@@ -6,6 +6,7 @@ Lately I'm focused on the intersection of **AI agents, infrastructure and securi
 giving agents real access to real systems, with the least privilege they need and nothing more.
 
 - 🛠️ Co-founder & CTO at **veluri-tech**
+- 🏢 Software Engineer and AI Manager at **TÜV SÜD**
 - 🔐 AppSec, least-privilege design, OSINT
 - ☸️ Kubernetes, observability and backups in my own lab — I run what I write about
 - 🤖 Agentic AI: scoped tools, audit trails, guardrails that hold
